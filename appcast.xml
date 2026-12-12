@@ -1,0 +1,14 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Bellhop</title>
+        <item>
+            <title>0.1.0</title>
+            <pubDate>Sat, 12 Dec 2026 14:49:23 -0800</pubDate>
+            <sparkle:version>1</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/builtby-win/bellhop-releases/releases/download/v0.1.0/Bellhop-0.1.0.zip" length="2249403" type="application/octet-stream" sparkle:edSignature="EyM5WIZ9LyqNniSipTlbATwufYVdZj3fsGVAOOv9aPYXy5OI8FUf9XfHqf86HCIndvEljzgpWAGSQ8aNr9gWBw=="/>
+        </item>
+    </channel>
+</rss>
