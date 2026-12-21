@@ -3,6 +3,14 @@
     <channel>
         <title>Bellhop</title>
         <item>
+            <title>0.3.8</title>
+            <pubDate>Mon, 21 Dec 2026 10:10:50 -0800</pubDate>
+            <sparkle:version>13</sparkle:version>
+            <sparkle:shortVersionString>0.3.8</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/builtby-win/bellhop/releases/download/v0.3.8/Bellhop-0.3.8.zip" length="3110124" type="application/octet-stream" sparkle:edSignature="NsbTr0wu7MwfWwn/iIzDotuC+VFEo540nAfdyevC+rLioZxhB4LSGjfZGNQvGsBvO+vTtNkZyEi3awObkPHkCg=="/>
+        </item>
+        <item>
             <title>0.3.7</title>
             <pubDate>Mon, 21 Dec 2026 10:07:41 -0800</pubDate>
             <sparkle:version>12</sparkle:version>
@@ -17,14 +25,6 @@
             <sparkle:shortVersionString>0.3.6</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/builtby-win/bellhop/releases/download/v0.3.6/Bellhop-0.3.6.zip" length="3109305" type="application/octet-stream" sparkle:edSignature="3XRB9FhfaZAEObLlMZ4ruUK3QQj6Dg3rQXAaNrKTf32QMkqt7kDUiSMDaqjc3X9YSKByCjrBxH0dHnKj+tesDw=="/>
-        </item>
-        <item>
-            <title>0.3.5</title>
-            <pubDate>Mon, 21 Dec 2026 09:55:35 -0800</pubDate>
-            <sparkle:version>10</sparkle:version>
-            <sparkle:shortVersionString>0.3.5</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/builtby-win/bellhop/releases/download/v0.3.5/Bellhop-0.3.5.zip" length="3105883" type="application/octet-stream" sparkle:edSignature="P8Cp83pEKcnBliJ7jGY0js2t8S0CggtYp2eG7PYtcoviIQQlZaGBqD+ovv+7/ynpaxu95Ys6dfJo6ma0RBctBw=="/>
         </item>
     </channel>
 </rss>
