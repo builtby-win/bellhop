@@ -1,8 +1,8 @@
 cask "bellhop" do
-  version "0.3.10"
-  sha256 "e14d08e5a41c3e35ea01f697cda3fec2321ddbed5924d5eb6d31b9dac84cecb7"
+  version "0.3.11"
+  sha256 "6e0eb0fd6d4a7b9c342bb6652d331c8cf471de4a32d5a0d0b5edff9bd1400a99"
 
-  url "https://github.com/builtby-win/bellhop/releases/download/v0.3.10/Bellhop.dmg",
+  url "https://github.com/builtby-win/bellhop/releases/download/v0.3.11/Bellhop.dmg",
       verified: "github.com/builtby-win/bellhop/"
   name "Bellhop"
   desc "Notification Center and live banners from the keyboard"
