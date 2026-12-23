@@ -3,6 +3,19 @@
     <channel>
         <title>Bellhop</title>
         <item>
+            <title>0.6.0</title>
+            <pubDate>Wed, 23 Dec 2026 12:59:24 -0800</pubDate>
+            <sparkle:version>21</sparkle:version>
+            <sparkle:shortVersionString>0.6.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<div style="white-space: pre-wrap">• Redesigned inbox that drops from the menu bar icon (or opens at the top right)
+• J/K to move, X to dismiss, / to search
+• ⌘↩ now opens the newest banner
+• Try Bellhop or Notification Center from Settings</div>
+]]></description>
+            <enclosure url="https://github.com/builtby-win/bellhop/releases/download/v0.6.0/Bellhop-0.6.0.zip" length="3313569" type="application/octet-stream" sparkle:edSignature="4zsTn/sjEV2TMAaaA4xn7JNZ/s11En/oIzKUbhNIoEwpZPOE2x12Euwa4l94LgHa3jjC0yQab91RCxVK3/gPDA=="/>
+        </item>
+        <item>
             <title>0.5.0</title>
             <pubDate>Wed, 23 Dec 2026 10:57:50 -0800</pubDate>
             <sparkle:version>20</sparkle:version>
@@ -24,14 +37,6 @@
 • Only replaces an earlier Bellhop copy when moving to Applications.</div>
 ]]></description>
             <enclosure url="https://github.com/builtby-win/bellhop/releases/download/v0.4.1/Bellhop-0.4.1.zip" length="3229307" type="application/octet-stream" sparkle:edSignature="5uqcJi8vldSEvH5Zt+PmSZjVSnwYNgZAM47kBJqZo0pCaYHfEqWFfTmSTfp+oE7HEPNbmXCn94ATlwqVBo6eAw=="/>
-        </item>
-        <item>
-            <title>0.4.0</title>
-            <pubDate>Mon, 21 Dec 2026 22:57:21 -0800</pubDate>
-            <sparkle:version>18</sparkle:version>
-            <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/builtby-win/bellhop/releases/download/v0.4.0/Bellhop-0.4.0.zip" length="3922526" type="application/octet-stream" sparkle:edSignature="b4TV+YwEiCQ4WGZ2o7hzpa6tuMH1mCfgXTwazhzM6HFOiFDV95nHmEL8w1inJG1et3yskipIf48SGSXvtAWSCA=="/>
         </item>
     </channel>
 </rss>
