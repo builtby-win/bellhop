@@ -3,6 +3,16 @@
     <channel>
         <title>Bellhop</title>
         <item>
+            <title>0.5.0</title>
+            <pubDate>Wed, 23 Dec 2026 10:57:50 -0800</pubDate>
+            <sparkle:version>20</sparkle:version>
+            <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<div style="white-space: pre-wrap">Bursts of notifications: ⌘↩ stays on the banner you're aiming at, and replaced banners queue under the menu bar icon (⌘↩ first, ⌥1–⌥9 the rest). Fixes presses being dropped or opening the wrong notification.</div>
+]]></description>
+            <enclosure url="https://github.com/builtby-win/bellhop/releases/download/v0.5.0/Bellhop-0.5.0.zip" length="3281409" type="application/octet-stream" sparkle:edSignature="LimKKPQ2mkzm8s0rpKIEr/b8XPzuUbeerx8skzr1V+P3Y1U0S4HRWNU/EAyW2DxAbiRJOvLvuLaUNyhZu+lXCw=="/>
+        </item>
+        <item>
             <title>0.4.1</title>
             <pubDate>Tue, 22 Dec 2026 15:01:36 -0800</pubDate>
             <sparkle:version>19</sparkle:version>
@@ -22,14 +32,6 @@
             <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/builtby-win/bellhop/releases/download/v0.4.0/Bellhop-0.4.0.zip" length="3922526" type="application/octet-stream" sparkle:edSignature="b4TV+YwEiCQ4WGZ2o7hzpa6tuMH1mCfgXTwazhzM6HFOiFDV95nHmEL8w1inJG1et3yskipIf48SGSXvtAWSCA=="/>
-        </item>
-        <item>
-            <title>0.3.12</title>
-            <pubDate>Mon, 21 Dec 2026 17:26:36 -0800</pubDate>
-            <sparkle:version>17</sparkle:version>
-            <sparkle:shortVersionString>0.3.12</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/builtby-win/bellhop/releases/download/v0.3.12/Bellhop-0.3.12.zip" length="3746193" type="application/octet-stream" sparkle:edSignature="I1ey/tOTXVJMhnPyw3vMHLVnjGfP9ra3y6Sb30UArvJRPXXdBjw4LGJqYff1t6+dN755q2xG7Ql0AxtWeR+OBw=="/>
         </item>
     </channel>
 </rss>
