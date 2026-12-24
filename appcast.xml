@@ -3,6 +3,18 @@
     <channel>
         <title>Bellhop</title>
         <item>
+            <title>0.7.1</title>
+            <pubDate>Thu, 24 Dec 2026 14:06:32 -0800</pubDate>
+            <sparkle:version>23</sparkle:version>
+            <sparkle:shortVersionString>0.7.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<div style="white-space: pre-wrap">Dismissing a notification now removes it from Notification Center too, once the inbox closes. ⌘Z undoes until then.
+The Delete key dismisses the selected row; X still works.
+Swiping in from the screen edge opens the inbox at that side, whatever the position setting says.</div>
+]]></description>
+            <enclosure url="https://github.com/builtby-win/bellhop/releases/download/v0.7.1/Bellhop-0.7.1.zip" length="3370801" type="application/octet-stream" sparkle:edSignature="XC0CWeovwquRgykPEYVRo8tm3zANjdSaeUrURfTGX+k6cQBdn+DnjfD92D0A7J1zED6NXR73v9TjT44IWmjZAw=="/>
+        </item>
+        <item>
             <title>0.7.0</title>
             <pubDate>Wed, 23 Dec 2026 18:19:52 -0800</pubDate>
             <sparkle:version>22</sparkle:version>
@@ -27,16 +39,6 @@
 • Try Bellhop or Notification Center from Settings</div>
 ]]></description>
             <enclosure url="https://github.com/builtby-win/bellhop/releases/download/v0.6.0/Bellhop-0.6.0.zip" length="3313569" type="application/octet-stream" sparkle:edSignature="4zsTn/sjEV2TMAaaA4xn7JNZ/s11En/oIzKUbhNIoEwpZPOE2x12Euwa4l94LgHa3jjC0yQab91RCxVK3/gPDA=="/>
-        </item>
-        <item>
-            <title>0.5.0</title>
-            <pubDate>Wed, 23 Dec 2026 10:57:50 -0800</pubDate>
-            <sparkle:version>20</sparkle:version>
-            <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<div style="white-space: pre-wrap">Bursts of notifications: ⌘↩ stays on the banner you're aiming at, and replaced banners queue under the menu bar icon (⌘↩ first, ⌥1–⌥9 the rest). Fixes presses being dropped or opening the wrong notification.</div>
-]]></description>
-            <enclosure url="https://github.com/builtby-win/bellhop/releases/download/v0.5.0/Bellhop-0.5.0.zip" length="3281409" type="application/octet-stream" sparkle:edSignature="LimKKPQ2mkzm8s0rpKIEr/b8XPzuUbeerx8skzr1V+P3Y1U0S4HRWNU/EAyW2DxAbiRJOvLvuLaUNyhZu+lXCw=="/>
         </item>
     </channel>
 </rss>
