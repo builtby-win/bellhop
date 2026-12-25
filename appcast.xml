@@ -3,6 +3,17 @@
     <channel>
         <title>Bellhop</title>
         <item>
+            <title>0.8.0</title>
+            <pubDate>Thu, 24 Dec 2026 23:23:35 -0800</pubDate>
+            <sparkle:version>24</sparkle:version>
+            <sparkle:shortVersionString>0.8.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<div style="white-space: pre-wrap">Answer messages without leaving the inbox (Pro). Press R, or click Reply, on a notification that takes a reply. Return sends, Shift+Return adds a line, and Esc keeps your draft.
+See whether a reply was sent. If it wasn't, your draft stays.</div>
+]]></description>
+            <enclosure url="https://github.com/builtby-win/bellhop/releases/download/v0.8.0/Bellhop-0.8.0.zip" length="3465986" type="application/octet-stream" sparkle:edSignature="p+jbmLWDP0hneT5Mjm3THxRe9W7qD+f0s1zCLnCgpA44L78I6zm+LlkhpCyvOFBDtZCyEDk6omfbEpvv+G/qBw=="/>
+        </item>
+        <item>
             <title>0.7.1</title>
             <pubDate>Thu, 24 Dec 2026 14:06:32 -0800</pubDate>
             <sparkle:version>23</sparkle:version>
@@ -26,19 +37,6 @@ Swiping in from the screen edge opens the inbox at that side, whatever the posit
 - Experimental (off by default): jump straight to the message box after opening a chat.</div>
 ]]></description>
             <enclosure url="https://github.com/builtby-win/bellhop/releases/download/v0.7.0/Bellhop-0.7.0.zip" length="3346638" type="application/octet-stream" sparkle:edSignature="8jJg3SyfaVJgLnsHoTMv0O+2yW+tHHFF1WbEvup6nX5M3BTRrvlWUbtsLGBOwcIILOUkbjsTyPLHTJ+QmFj3Cw=="/>
-        </item>
-        <item>
-            <title>0.6.0</title>
-            <pubDate>Wed, 23 Dec 2026 12:59:24 -0800</pubDate>
-            <sparkle:version>21</sparkle:version>
-            <sparkle:shortVersionString>0.6.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<div style="white-space: pre-wrap">• Redesigned inbox that drops from the menu bar icon (or opens at the top right)
-• J/K to move, X to dismiss, / to search
-• ⌘↩ now opens the newest banner
-• Try Bellhop or Notification Center from Settings</div>
-]]></description>
-            <enclosure url="https://github.com/builtby-win/bellhop/releases/download/v0.6.0/Bellhop-0.6.0.zip" length="3313569" type="application/octet-stream" sparkle:edSignature="4zsTn/sjEV2TMAaaA4xn7JNZ/s11En/oIzKUbhNIoEwpZPOE2x12Euwa4l94LgHa3jjC0yQab91RCxVK3/gPDA=="/>
         </item>
     </channel>
 </rss>
