@@ -3,6 +3,18 @@
     <channel>
         <title>Bellhop</title>
         <item>
+            <title>0.8.1</title>
+            <pubDate>Sat, 26 Dec 2026 17:31:52 -0800</pubDate>
+            <sparkle:version>25</sparkle:version>
+            <sparkle:shortVersionString>0.8.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<div style="white-space: pre-wrap">Replying no longer flashes Notification Center: its panel is parked off-screen before the rail slides in.
+
+Pressing or dismissing a notification from the inbox gets the same quiet Notification Center startup.</div>
+]]></description>
+            <enclosure url="https://github.com/builtby-win/bellhop/releases/download/v0.8.1/Bellhop-0.8.1.zip" length="3493078" type="application/octet-stream" sparkle:edSignature="4b0uSmVjk9Wi2Kcm8LYO3tMH2xEXZd8K9Kj9sqwkfYfZ1gZEphTjXz/PAqyr/h3Oktat6PEno1FLlEiVF/IvDg=="/>
+        </item>
+        <item>
             <title>0.8.0</title>
             <pubDate>Thu, 24 Dec 2026 23:23:35 -0800</pubDate>
             <sparkle:version>24</sparkle:version>
@@ -24,19 +36,6 @@ The Delete key dismisses the selected row; X still works.
 Swiping in from the screen edge opens the inbox at that side, whatever the position setting says.</div>
 ]]></description>
             <enclosure url="https://github.com/builtby-win/bellhop/releases/download/v0.7.1/Bellhop-0.7.1.zip" length="3370801" type="application/octet-stream" sparkle:edSignature="XC0CWeovwquRgykPEYVRo8tm3zANjdSaeUrURfTGX+k6cQBdn+DnjfD92D0A7J1zED6NXR73v9TjT44IWmjZAw=="/>
-        </item>
-        <item>
-            <title>0.7.0</title>
-            <pubDate>Wed, 23 Dec 2026 18:19:52 -0800</pubDate>
-            <sparkle:version>22</sparkle:version>
-            <sparkle:shortVersionString>0.7.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<div style="white-space: pre-wrap">- Opening a notification now gives the app it opens the keyboard.
-- Fixed: opening the right notification when newer banners push it down.
-- Simpler queue with a stable order, and a per-app option to never queue.
-- Experimental (off by default): jump straight to the message box after opening a chat.</div>
-]]></description>
-            <enclosure url="https://github.com/builtby-win/bellhop/releases/download/v0.7.0/Bellhop-0.7.0.zip" length="3346638" type="application/octet-stream" sparkle:edSignature="8jJg3SyfaVJgLnsHoTMv0O+2yW+tHHFF1WbEvup6nX5M3BTRrvlWUbtsLGBOwcIILOUkbjsTyPLHTJ+QmFj3Cw=="/>
         </item>
     </channel>
 </rss>
